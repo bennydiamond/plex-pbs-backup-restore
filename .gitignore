@@ -1,0 +1,12 @@
+# Ignore active environment files and credentials
+*.env
+pbs_media_stack.env
+
+# Temporary staging and backup directories
+/var/tmp/media_stack_backup*
+/var/tmp/media_restore_staging*
+
+# OS and Editor noise
+.DS_Store
+*.swp
+*.bak
