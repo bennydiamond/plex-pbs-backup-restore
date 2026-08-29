@@ -10,3 +10,10 @@ pbs_media_stack.env
 .DS_Store
 *.swp
 *.bak
+
+# Database and SQLite files
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
